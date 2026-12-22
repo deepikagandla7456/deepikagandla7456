@@ -38,10 +38,10 @@
 # GitHub Stats:
 
 <div align="center">
-  
-![](https://github-readme-stats.shion.dev/api?username=deepikagandla7456&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=deepikagandla7456&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=deepikagandla7456&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=deepikagandla7456&show_icons=true&theme=radical)<br/>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=deepikagandla7456&theme=radical)<br/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deepikagandla7456&layout=compact&theme=radical)
 
 </div>
 
