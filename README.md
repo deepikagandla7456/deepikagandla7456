@@ -39,9 +39,17 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=deepikagandla7456&show_icons=true&theme=radical)<br/><br/>
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=deepikagandla7456&theme=radical)<br/><br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deepikagandla7456&layout=compact&theme=radical)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=deepikagandla7456&show_icons=true&theme=radical)
+
+<br/><br/>
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=deepikagandla7456&theme=radical)
+
+<br/><br/>
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=deepikagandla7456&layout=compact&theme=radical)
+
 
 </div>
 
